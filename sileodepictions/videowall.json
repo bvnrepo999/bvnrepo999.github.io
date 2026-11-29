@@ -73,12 +73,12 @@
 {
 "class":"DepictionTableTextView",
 "title":"Ngày tải lên",
-"text":"15/3/2026"
+"text":"29/11/2026"
 },
 {
 "class":"DepictionTableTextView",
 "title":"Khả năng tương thích",
-"text":"iOS 15.0 đến 16.7.12"
+"text":"iOS 15.0 đến 18.x"
 },
 {
 "class":"DepictionLabelView",
@@ -95,7 +95,7 @@
 "views":[
 {
 "class":"DepictionMarkdownView",
-"markdown":"#### 1.0.2\n\n- Sửa lỗi âm thanh ở Màn hình khoá\n\n #### 1.0.1\n\n- Thêm hỗ trợ iOS15,sửa lỗi\n\n #### 1.0.0\n\nLần đầu phát hành"
+"markdown":"#### 1.0.7\n\n- Thêm hỗ trợ ios 17&18\n\n #### 1.0.2\n\n- Sửa lỗi âm thanh ở Màn hình khoá\n\n #### 1.0.1\n\n- Thêm hỗ trợ iOS15,sửa lỗi\n\n #### 1.0.0\n\nLần đầu phát hành"
 }
 ],
 "class":"DepictionStackView"
