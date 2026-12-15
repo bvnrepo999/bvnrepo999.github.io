@@ -1,0 +1,261 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://bvnrepo999.github.io/icon/iconhoops.png",
+  "tintColor": "#1685E9",
+  "tabs": [
+    {
+      "tabname": "Mô tả",
+      "views": [
+        {
+          "text": "Nhóm trò chuyện Tele BVN Repo",
+          "action": "https://t.me/bvnrepo",
+          "openExternal": 1,
+          "class": "DepictionButtonView"
+        },
+        {
+          "class": "DepictionTabView",
+          "tabs": [
+            {
+              "class": "DepictionStackView",
+              "tabname": "Tiếng Việt",
+              "views": [
+                {
+                  "class": "DepictionScreenshotsView",
+                  "screenshots": [
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/1.png",
+                      "accessibilityText": "Bảng chọn 24 trò chơi của IconHoops với nút đổi ngôn ngữ và bật tắt âm thanh."
+                    },
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/2.png",
+                      "accessibilityText": "Bàn 9 Pool với đường ngắm, thanh lực bên phải và nút chỉnh ép phê."
+                    },
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/3.png",
+                      "accessibilityText": "Shop cơ với sáu mẫu cơ, số dư xu và nút mua cơ Bắc Cực."
+                    }
+                  ],
+                  "itemCornerRadius": 12,
+                  "itemSize": "{220,390}"
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "IconHoops"
+                },
+                {
+                  "class": "DepictionMarkdownView",
+                  "markdown": "**IconHoops** biến các biểu tượng ứng dụng trên màn hình chính iPhone thành một phần của **24 trò chơi**. Nhấn giữ **Tìm kiếm** khoảng nửa giây, nhấc tay rồi chọn một trò. Bạn có thể ném biểu tượng vào rổ, lái xe né icon hoặc thử sức với máy trên bàn bida.\n\n### Bida một mình hoặc đấu với máy\n\n- **Chơi đơn** với 6 bi và tối đa 16 cú đánh. Dọn sạch bàn để nhận 50 xu.\n- **8 Pool và 9 Pool** có chế độ đánh theo thứ tự. Hai bên cùng đánh từ bi số 1 đến bi cuối. Hãy chọn lỗ trước khi đánh bi chốt. Nếu bi chốt rơi vào lỗ khác, bạn thua ván đó.\n- **15 Pool** chia nhóm chẵn và lẻ theo bi đầu tiên vào lỗ hợp lệ. Dọn hết nhóm của mình rồi đánh bi 15 để thắng.\n- **Đấu máy** theo thể thức chạm 3 hoặc chạm 5. Chọn bên phá trước và giới hạn 15, 30, 45 hoặc 60 giây mỗi lượt. Hết giờ, đối thủ được đánh.\n\n### Tích xu và chọn cơ\n\nThắng mỗi ván đấu máy được **100 xu**. Thắng trận chạm 3 được thưởng thêm **150 xu**, chạm 5 được thưởng thêm **300 xu**.\n\nBạn có sẵn cơ **Lam Ngọc** miễn phí. Mở **Shop cơ** để xem trước và dùng xu mua 5 mẫu Pro, VIP và VIP Pro. Mỗi mẫu thay đổi hình dáng cây cơ và thanh lực, giữ nguyên lực đánh và độ chính xác.\n\nBàn đổi sau mỗi ván hoàn tất, với **8 mẫu** từ Vịnh Ngọc đến Thiên Hà. IconHoops lưu số xu, cơ đã mua, cơ đang dùng và bàn kế tiếp trên thiết bị.\n\n### 23 trò chơi khác\n\n- **Thể thao** gồm Bóng rổ, Sút phạt, Khúc côn cầu, Golf mini và Bowling mini.\n- **Thử phản xạ** với Ném vào thùng, Lướt gió, Đua xe né icon, Bắn tàu vũ trụ, Phá gạch icon, Rắn săn mồi, Vượt sông, Bắt chuột và Chém trái cây.\n- **Căn thời điểm** khi xây Tháp mây hoặc thả móc trong Đào vàng.\n- **Giải đố và chiến thuật** gồm Xếp khối, Nối icon, Lật thẻ, Ghép số, Bốn quân, Bong bóng và Cờ lật.\n\n### Ngôn ngữ và âm thanh\n\nChuyển giữa **tiếng Việt và tiếng Anh** ngay trên bảng chọn. Bộ 95 mẫu âm thanh có hiệu ứng riêng cho từng trò. Nút loa bật hoặc tắt tiếng toàn bộ trò chơi. Riêng bida có các mức 15%, 30%, 55% và tắt tiếng. Tweak ghi nhớ lựa chọn của bạn."
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "Cách sử dụng"
+                },
+                {
+                  "class": "DepictionMarkdownView",
+                  "markdown": "1. Cài gói **IconHoops** phù hợp với jailbreak **Rootless** hoặc **RootHide**, sau đó respring.\n2. Trên màn hình chính, nhấn giữ **Tìm kiếm** hoặc hàng chấm trang khoảng nửa giây rồi nhấc tay. Chạm vào trò muốn chơi.\n3. Trong **Bida**, chọn bàn và bấm **Bắt đầu trận**. Chạm mặt bàn để ngắm, vuốt quanh bi trắng để xoay cơ và dùng nút **±0,1°** để chỉnh góc. Chạm **Ép phê** để đặt điểm đánh trên bi cái.\n4. Với **Kéo lực dọc**, kéo núm bên phải xuống rồi thả để đánh. Kéo núm về vị trí ban đầu trước khi thả để hủy.\n5. Mở **Shop cơ** khi chọn bàn hoặc giữa hai ván. Chạm một mẫu để xem trước, sau đó chọn **Mua và dùng**. Chọn lại cơ đã sở hữu sẽ không tốn xu.\n6. Chạm nút **bốn ô vuông** để đổi trò hoặc **×** để trở về màn hình chính."
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "Thông tin"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Tác giả",
+                  "text": "BVN"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Phiên bản",
+                  "text": "1.10.0"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Thể loại",
+                  "text": "Tweaks · Trò chơi"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "iOS tối thiểu",
+                  "text": "iOS 15.0+"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Jailbreak",
+                  "text": "Rootless · RootHide"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Mã gói",
+                  "text": "vn.iconhoops"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "IconHoops bởi BVN · Mô tả bởi BVN Repo",
+                  "textColor": "#999999",
+                  "fontSize": 10.0,
+                  "alignment": 1
+                }
+              ]
+            },
+            {
+              "class": "DepictionStackView",
+              "tabname": "English",
+              "views": [
+                {
+                  "class": "DepictionScreenshotsView",
+                  "screenshots": [
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/1.png",
+                      "accessibilityText": "The IconHoops picker with 24 games, language switching and sound controls."
+                    },
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/2.png",
+                      "accessibilityText": "A 9 Pool table with an aiming guide, right-hand power bar and spin control."
+                    },
+                    {
+                      "url": "https://bvnrepo999.github.io/infodeb/iconhoops/Screenshots/3.png",
+                      "accessibilityText": "The cue shop showing six designs, the coin balance and the option to buy Polar Ice."
+                    }
+                  ],
+                  "itemCornerRadius": 12,
+                  "itemSize": "{220,390}"
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "IconHoops"
+                },
+                {
+                  "class": "DepictionMarkdownView",
+                  "markdown": "**IconHoops** turns the app icons on your iPhone Home Screen into part of **24 mini games**. Hold **Search** for about half a second, release, then pick a game. Shoot an icon through a hoop, dodge icons on the road, or challenge the CPU to a game of pool.\n\n### Play pool solo or against the CPU\n\n- **Solo** gives you 16 shots to clear 6 balls. Clear the table to earn 50 coins.\n- **8 Pool and 9 Pool** offer an in-order mode. Both players follow the same sequence from the 1 ball to the final ball. Call a pocket before the final shot. Sinking the last ball in a different pocket loses the rack.\n- **15 Pool** assigns odd and even balls based on the first legal object ball pocketed. Clear your group, then sink the 15 to win.\n- **CPU matches** are first to 3 or 5 racks. Choose who breaks first and set a 15, 30, 45 or 60 second shot clock. When time runs out, your opponent takes the turn.\n\n### Earn coins and choose your cue\n\nEach rack you win against the CPU earns **100 coins**. Win a first-to-3 match for **150 bonus coins** or a first-to-5 match for **300 bonus coins**.\n\nStart with the **Jade Tide** cue for free. Open the **Cue shop** to preview and buy five more Pro, VIP and VIP Pro designs with in-game coins. Each design changes the look of the cue and power bar while keeping shot power and accuracy the same.\n\nThe table changes after each completed rack. Play through **8 designs**, from Jade Bay to Galaxy. IconHoops saves your balance, purchased cues, equipped cue and next table on your device.\n\n### 23 more games\n\n- **Sports** include Hoops, Penalties, Air Hockey, Mini Golf and Pocket Bowl.\n- **Test your reflexes** in Paper Toss, Glider, Lane Race, Space Patrol, Brick Breaker, Snake, River Hop, Mole Patrol and Fruit Rush.\n- **Time your moves** in Sky Tower and Gold Rush.\n- **Puzzles and strategy** include Blocks, Icon Link, Match Pairs, Number Merge, Four in a Row, Bubble Pop and Flip Discs.\n\n### Language and sound\n\nSwitch between **English and Vietnamese** in the game picker. The 95 sound samples include distinct effects for each game. The speaker button controls sound across all games. Pool also has its own volume settings of 15%, 30%, 55% and mute. IconHoops remembers your preferences."
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "How to use"
+                },
+                {
+                  "class": "DepictionMarkdownView",
+                  "markdown": "1. Install the **IconHoops** package for your **Rootless** or **RootHide** jailbreak, then respring.\n2. On the Home Screen, hold **Search** or the page dots for about half a second and release. Tap a game to begin.\n3. In **Pool**, choose a table and tap **Start match**. Tap the cloth to aim, swipe around the cue ball to rotate the cue, and use **±0.1°** to fine-tune the angle. Tap **Spin** to set the contact point.\n4. With **Side power**, pull down the handle on the right and release to shoot. Slide the handle back to the top before releasing to cancel.\n5. Open the **Cue shop** during setup or between racks. Tap a cue to preview it, then tap **Buy & equip**. You can switch back to any cue you own for free.\n6. Tap the **four-square button** to switch games or **×** to return to the Home Screen."
+                },
+                {
+                  "class": "DepictionSpacerView",
+                  "spacing": 12
+                },
+                {
+                  "class": "DepictionHeaderView",
+                  "title": "Information"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Developer",
+                  "text": "BVN"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Version",
+                  "text": "1.10.0"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Category",
+                  "text": "Tweaks · Games"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Minimum iOS",
+                  "text": "iOS 15.0+"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Jailbreak",
+                  "text": "Rootless · RootHide"
+                },
+                {
+                  "class": "DepictionTableTextView",
+                  "title": "Package ID",
+                  "text": "vn.iconhoops"
+                },
+                {
+                  "class": "DepictionLabelView",
+                  "text": "IconHoops by BVN · Depiction by BVN Repo",
+                  "textColor": "#999999",
+                  "fontSize": 10.0,
+                  "alignment": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "class": "DepictionStackView"
+    },
+    {
+      "tabname": "Thay đổi",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### IconHoops 1.10.0\n\n- Thêm ví xu và phần thưởng khi dọn bàn chơi đơn, thắng ván hoặc thắng trận đấu máy.\n- Ra mắt **Shop cơ** với Lam Ngọc miễn phí và 5 cơ mua bằng xu. Khi mở shop giữa hai ván, đồng hồ chuyển ván tạm dừng.\n- Thêm 8 mẫu bàn bida. Lưu số dư, bộ sưu tập cơ, cơ đang dùng và bàn kế tiếp trên máy.\n- Giảm tiếng va chạm dồn khi phá bi và thêm âm lượng riêng cho bida, mặc định 30%.\n\n### IconHoops 1.9.1\n\n- Mở rộng thư viện lên 95 mẫu âm thanh với hiệu ứng riêng cho từng trò.\n- Phân biệt tiếng đầu cơ, bi va nhau, bi chạm băng và bi rơi vào lỗ.\n\n### IconHoops 1.9.0\n\n- Thêm Bowling mini, Chém trái cây, Bong bóng và Cờ lật, nâng tổng số lên 24 trò.\n- Tách thao tác ngắm và chỉnh lực trong bida. Thêm thanh lực dọc, đường dự đoán sau va chạm và nút chỉnh góc từng 0,1°.\n\n---\n\n### IconHoops 1.10.0 — English\n\n- Earn coins for clearing a solo table, winning a rack or winning a CPU match.\n- Visit the **Cue shop** for the free Jade Tide cue and five designs you can buy with coins. Opening the shop between racks pauses the countdown.\n- Play on eight table designs. Your balance, cue collection, equipped cue and next table are saved locally.\n- Reduced overlapping impact sounds on the break. Pool has a separate volume control set to 30% by default.\n\n### IconHoops 1.9.1 — English\n\n- Expanded the sound library to 95 samples with distinct effects for each game.\n- Added separate sounds for cue strikes, ball collisions, cushion hits and pocketed balls.\n\n### IconHoops 1.9.0 — English\n\n- Added Pocket Bowl, Fruit Rush, Bubble Pop and Flip Discs, bringing the total to 24 games.\n- Separated aiming from shot power in Pool. Added a vertical power bar, predicted contact paths and 0.1° aiming controls."
+        }
+      ],
+      "class": "DepictionStackView"
+    },
+    {
+      "tabname": "Hỗ trợ",
+      "views": [
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Paypal",
+          "action": "https://www.paypal.com/paypalme/repocydiaBVN/"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mua cho tôi một ly cà phê",
+          "action": "https://support-jailbreak.github.io/infodeb/DONATE/"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram Admin",
+          "action": "https://t.me/bvnsupport"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Nhóm Telegram",
+          "action": "https://t.me/repobvn"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Fanpage Facebook",
+          "action": "https://facebook.com/repocydiaBVN"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Copyright © 2026 by BVN",
+          "textColor": "#999999",
+          "fontSize": 10.0,
+          "alignment": 1
+        }
+      ],
+      "class": "DepictionStackView"
+    }
+  ],
+  "class": "DepictionTabView"
+}
