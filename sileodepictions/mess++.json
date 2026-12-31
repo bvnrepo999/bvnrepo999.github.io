@@ -1,139 +1,452 @@
 {
-"minVersion":"0.4",
-"headerImage":"https://bvnrepo999.github.io/icon/sileo.png",
-"tintColor":"#5777B8",
-"tabs":[
-{
-"tabname":"Chi tiết",
-"views":[
-{
-"text": "Nhóm trò chuyện Tele BVN Repo",
-"action": "https://t.me/bvnrepo",
-"openExternal": 1,
-"class": "DepictionButtonView"
-},
-{
-"class":"DepictionScreenshotsView",
-"screenshots":[
-{
-"url":"https://bvnrepo999.github.io/infodeb/mess++/Screenshots/1.png",
-"accessibilityText":"Screenshot"
-},
-{
-"url":"https://bvnrepo999.github.io/infodeb/mess++/Screenshots/2.png",
-"accessibilityText":"Screenshot"
-}
-],
-"itemCornerRadius":0,
-"itemSize":"{185,400}"
-},
-{
-"markdown":"Messenger++\n\n ### Bổ sung các tính năng hữu ích cho ứng dụng Messenger\n\n ### Các tính năng:\n\n- Chặn quảng cáo\n\n- Tắt đã xem tin nhắn\n\n- Hiển thị con mắt\n\n- Xác nhận trước khi gọi\n\n- Tải Story\n\n- Tăng độ dài video đăng tin\n\n- Tắt xem trước tin\n\n- Tắt đã xem tin\n\n- Tắt đang gõ tin nhắn\n\n- Lưu ảnh 1 lần\n\n- Lưu video 1 lần\n\n- Không thông báo đã chụp ảnh màn hình ảnh 1 lần\n\n- Ẩn mục tin\n\n- Ẩn mục thông báo\n\n- Ẩn mục chát\n\n- Ẩn mục menu\n\n- Khoá đoạn chát\n\n- Lưu thông báo \n\n",
-"useSpacing":"true",
-"class":"DepictionMarkdownView"
-},
-{
-"class":"DepictionSpacerView"
-},
-{
-"class":"DepictionHeaderView",
-"title":"Liên hệ tôi "
-},
-{
-"markdown":"[**Ủng hộ**](https://bvnrepo.xyz/donate/) - Nhấn vào đây nè\n\n\n",
-"useSpacing":"true",
-"class":"DepictionMarkdownView"
-},
-{
-"class":"DepictionSpacerView"
-},
-{
-"class":"DepictionHeaderView",
-"title":"Thông tin"
-},
-{
-"class":"DepictionTableTextView",
-"title":"Tác giả",
-"text":"BvN"
-},
-{
-"class":"DepictionTableTextView",
-"title":"Thể loại",
-"text":"Tweak"
-},
-{
-"class":"DepictionTableTextView",
-"title":"Dung lượng",
-"text":"456 KB "
-},
-{
-"class":"DepictionTableTextView",
-"title":"Ngày tải lên",
-"text":"7/12/2026"
-},
-{
-"class":"DepictionTableTextView",
-"title":"Khả năng tương thích",
-"text":"iOS 15. đến 26.0.1"
-},
-{
-"class":"DepictionLabelView",
-"text":"Copyright © 2026 by BVN999",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
-}
-],
-"class":"DepictionStackView"
-},
-{
-"tabname":"Nhật ký thay đổi",
-"views":[
-{
-"class":"DepictionMarkdownView",
-"markdown":"### Phiên bản 1.1.5\n\n- Thêm ghi âm cuộc gọi\n\n- Thêm tắt ảnh tức thời\n\n- Sửa lỗi\n\n ### Phiên bản 1.0.7\n\n- Thêm khoá đoạn chát ,bảo mật quyền riêng tư của bạn\n\n ### Phiên bản 1.0.6\n\n- Phiên bản thử nghiệm lưu thông báo\n\n- xem lại tin nhắn đã bị thu hồi\n\n ### Phiên bản 1.0.5\n\n- Sửa lỗi\n\n ### Phiên bản 1.0.4\n\n- Sửa lỗi ko ẩn được vòng tròn AI\n\n- Thêm kiểu hiển thị Cài đặt Mess++ mới dành cho nhưng tài khoản ko hiển thị,Nhấp vào Tab Menu > Cài đặt sẽ có 1 biểu tượng ở bên góc phải để mở Mess++\n\n ### Phiên bản 1.0.3\n\n- Sửa đổi cài đặt Messs++\n\n- Thêm tải ảnh gửi 1 lần\n\n- Thêm tải video gửi 1 lần\n\n- Thêm ẩn mục thông báo\n\n- Thêm ẩn mục Menu\n\n- Thêm ẩn mục chát\n\n ### Phiên bản 1.0.2\n\n- Sửa lỗi\n\n ### Phiên bản 1.0.1\n\n- Sửa lỗi hiển thị con mắt\n\n- Thêm ẩn mục tin\n\n ### Phiên bản 1.0.0\n\n- Sửa lỗi văng Messenger\n\n- Thêm ẩn vìng tròn AI\n\n- Thêm ẩn Stori dưới mục tìm kiếm\n\n- Sửa lỗi không hiển thị cài đặt Mess++\n\n ### Phiên bản 0.0.1\n\n- Lần đầu phát hành"
-}
-],
-"class":"DepictionStackView"
-},
-{
-"tabname":"L.Hệ & Hỗ trợ",
-"views":[
-{
-"class":"DepictionTableButtonView",
-"title": "Paypal",
-"action": "https://www.paypal.com/paypalme/repocydiaBVN/"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Mua cho tôi một ly cà phê",
-"action": "https://support-jailbreak.github.io/infodeb/DONATE/"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Telegram Admin",
-"action": "https://t.me/bvnsupport"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Nhóm Telegram",
-"action": "https://t.me/repobvn"
-},
-{
-"class":"DepictionTableButtonView",
-"title": "Fanpage Facebook",
-"action": "https://facebook.com/repocydiaBVN"
-},
-{
-"class":"DepictionLabelView",
-"text":"Copyright © 2026 by BVN999",
-"textColor":"#999999",
-"fontSize":"10.0",
-"alignment":1
-}
-],
-"class":"DepictionStackView"
-}
-],
-"class":"DepictionTabView"
+  "minVersion": "0.4",
+  "headerImage": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/header.jpg",
+  "tintColor": "#395BE7",
+  "tabs": [
+    {
+      "tabname": "Tiếng Việt",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "MessPP 1.1.34"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Dịch ngay dưới tin nhắn, hẹn giờ gửi và dùng Face ID để khóa những đoạn chat bạn chọn. Tùy chỉnh cuộc gọi, âm thanh và giao diện Messenger trong menu **Mess++**.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Xem video giới thiệu · 1 phút 40 giây",
+          "action": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/MessPP-vi.mp4",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{198,352}",
+          "itemCornerRadius": 14,
+          "screenshots": [
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/00.jpg",
+              "accessibilityText": "MessPP 1.1.34 cho Messenger"
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/01.jpg",
+              "accessibilityText": "Dịch trò chuyện. Xem bản dịch dưới tin gốc và nhận gợi ý bằng ngôn ngữ bạn muốn khi soạn tin."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/02.jpg",
+              "accessibilityText": "Hẹn giờ gửi. Nhấn giữ hai ngón tay trong chat để đặt giờ, xem lại hoặc xóa lịch gửi."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/03.jpg",
+              "accessibilityText": "Quyền riêng tư. Chạm biểu tượng con mắt để đổi nhanh cách hiển thị trạng thái đã xem."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/04.jpg",
+              "accessibilityText": "Tin nhắn thu hồi. Mở thư viện để xem lại tin nhắn và ảnh thường mà Mess++ đã lưu trên máy."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/05.jpg",
+              "accessibilityText": "Khóa trò chuyện. Tìm theo tên người hoặc nhóm. Mở khóa bằng Face ID hoặc mã riêng 4 số."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/06.jpg",
+              "accessibilityText": "Tùy chọn cuộc gọi. Xác nhận khi gọi thoại hoặc video từ nút được hỗ trợ. Nghe máy như thường."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/07.jpg",
+              "accessibilityText": "Ghi âm cuộc gọi. Chạm REC hoặc bật ghi tự động. Thử thông báo REC trước khi ghi lúc khóa máy."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/08.jpg",
+              "accessibilityText": "Âm thanh. Nhập tệp âm thanh, nghe thử rồi chọn riêng nhạc chuông và âm báo tin nhắn."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/09.jpg",
+              "accessibilityText": "Ảnh và video. Ưu tiên ảnh HD khi gửi. Với nội dung xem một lần được hỗ trợ, nhấn giữ để lưu."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/10.jpg",
+              "accessibilityText": "Ảnh tức thì. Dùng ảnh hoặc video ngắn từ thư viện với camera đơn trong Ảnh tức thì."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/11.jpg",
+              "accessibilityText": "Tin. Tắt xem trước hoặc trạng thái đã xem tin. Nhấn giữ ảnh hay video để tải về."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/12.jpg",
+              "accessibilityText": "Nền và biểu tượng. Chọn nền riêng cho các trang chính và một nền chung cho các đoạn chat."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/13.jpg",
+              "accessibilityText": "Hộp thư. Ẩn quảng cáo, nút Meta AI và gợi ý kết bạn để tập trung vào các cuộc trò chuyện."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/14.jpg",
+              "accessibilityText": "Thanh điều hướng. Ẩn riêng tab Mọi người hoặc Thông báo. Nhấn giữ một tab để mở nhanh Mess++."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/vi/15.jpg",
+              "accessibilityText": "Thông báo và chia sẻ. Trên bản IPA, kiểm tra nhóm dùng chung cho thông báo và chia sẻ tệp."
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Giao diện minh họa với dữ liệu mẫu. Vuốt ngang để xem từng tính năng.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Xem theo từng chương",
+          "action": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/index.html#vi",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Cách mở Mess++"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Khi bảng chào xuất hiện, nhấn **Tiếp tục**. Nếu đã bật lối tắt, nhấn giữ một tab ở thanh dưới. Đổi ngôn ngữ bằng nút ở góc trên bên phải.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Tính năng"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Tin nhắn**\n\nĐọc tin mà không gửi trạng thái đã xem, bật nút con mắt để đổi nhanh và ẩn trạng thái đang gõ. Chặn quảng cáo và nội dung được tài trợ trong Messenger.\n\n**Dịch trò chuyện**\n\nXem bản dịch dưới tin gốc. Bật thêm dịch tin đã gửi hoặc gợi ý khi soạn. Chạm **Dùng**, sửa hoặc hoàn tác trước khi tự gửi. Có 16 ngôn ngữ đích tùy dịch vụ. Google Dịch dùng kết nối không chính thức. DeepL và Microsoft cần khóa API. Văn bản được gửi đến dịch vụ đã chọn.\n\n**Hẹn giờ gửi**\n\nNhấn giữ hai ngón tay trong chat để tạo, xem hoặc xóa tối đa 24 lịch. Có thể tạm dừng cả gửi và nhắc lịch. Để tự gửi, giữ máy mở khóa, Messenger ở phía trước, đúng tài khoản và ô soạn trống. Chat được khóa cần mở sẵn và đã xác thực. Xem lại lịch lỡ giờ trước khi gửi lại.\n\n**Thư viện tin thu hồi**\n\nXem lại văn bản và ảnh thường mà máy đã lưu đúng tin. Chạm ảnh để phóng to. Tùy chọn dùng bản xem trước giữ tạm phần chữ đủ điều kiện tối đa 7 ngày. Khi có khóa chat, Mess++ tạm dừng nhập bản xem trước từ thông báo.\n\n**Khóa trò chuyện**\n\nTìm theo tên người hoặc nhóm, lọc chat đã khóa và quản lý khóa trên máy. Chạm hai lần bằng hai ngón tay trong chat để khóa hoặc bỏ khóa. Tạo và đổi mã riêng 4 số, dùng Face ID hoặc khóa toàn bộ kèm thời gian ghi nhớ. Khóa bảo vệ màn hình chat. Tên và nội dung xem trước vẫn có thể hiện trong thông báo.\n\n**Cuộc gọi**\n\nHỏi lại trước khi gọi thoại hoặc video từ các nút được hỗ trợ. Nút nghe và gọi lại ở màn hình kết thúc dùng luồng Messenger. Dọn cuộc gọi bị treo chỉ yêu cầu iOS kết thúc đúng phiên chưa kết nối sau hai lần kiểm tra khi máy mở khóa và ứng dụng ở phía trước. Kết quả phụ thuộc CallKit.\n\n**Ghi âm**\n\nChạm REC hoặc bật ghi tự động khi cuộc gọi đã kết nối. Thử thông báo REC trước khi dùng chế độ ghi khi khóa máy hoặc chạy nền. Mở thư viện để nghe lại tệp M4A hoặc WAV, tối đa 2 GB mỗi tệp. Cần sự đồng ý của mọi người, quyền micro và quyền thông báo phù hợp. Âm thanh và thời gian chạy nền tùy iOS.\n\n**Dùng cuộc gọi gốc**\n\nBật rồi đóng hẳn và mở lại Messenger. REC, xác nhận gọi, nhạc chuông tùy chỉnh và dọn cuộc gọi treo sẽ tạm dừng. Các lựa chọn được giữ lại.\n\n**Âm thanh**\n\nNhập tệp, nghe thử, đổi tên hoặc xóa âm thanh. Đặt nhạc chuông cuộc gọi và âm báo tin nhắn riêng, hoặc quay về âm mặc định.\n\n**Ảnh và video**\n\nƯu tiên gửi ảnh HD. Với nội dung xem một lần được hỗ trợ, nhấn giữ để lưu ảnh, tải hoặc chia sẻ video. Có tùy chọn cho phép chụp màn hình và tắt phản hồi phát hiện ảnh chụp. Chỉ lưu hoặc chụp khi người gửi đồng ý.\n\n**Ảnh tức thì**\n\nẨn mục Ảnh tức thì trong hộp thư hoặc dùng ảnh và video dài 0,5–10 giây từ thư viện với camera đơn. Để chọn từ thư viện, hãy để Ảnh tức thì hiển thị.\n\n**Tin và Ghi chú**\n\nNhấn giữ để tải ảnh hoặc video trong Tin. Tắt xem trước, tắt thông báo đã xem tin hoặc ẩn hàng Tin và Ghi chú dưới ô tìm kiếm.\n\n**Giao diện**\n\nĐặt nền riêng cho trang chính và một nền chung cho các cuộc trò chuyện. Xem trước, chỉnh độ trong suốt và áp dụng từng nền. Chọn biểu tượng ứng dụng có trong bản cài. Ẩn nút Meta AI, đề xuất bạn bè hoặc lời nhắc cập nhật iOS trong Messenger. Vẫn nên cài bản vá bảo mật của iOS.\n\n**Thanh điều hướng**\n\nẨn tab Mọi người hoặc Thông báo. Khi bật lối tắt, nhấn giữ một tab để mở Mess++. Đổi ngôn ngữ ở góc trên bên phải menu.\n\n**Thông báo và chia sẻ**\n\nTrên bản IPA, kiểm tra App Group, quyền xem trước và trạng thái đăng ký thông báo. Có thể mở cài đặt iOS hoặc yêu cầu đăng ký lại. Việc gộp thông báo trùng cần khớp đúng tin. Phần mở rộng phụ thuộc cấu hình ký. Xuất nhật ký chẩn đoán khi cần hỗ trợ.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Thông tin"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "BVN"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Thể loại",
+          "text": "Tweak"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Messenger",
+          "text": "592.0.0 · 1143798225"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "Tweak từ 15 · IPA từ 15.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Cài đặt",
+          "text": "Rootless · TrollFools · IPA"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Tính năng có thể khác nhau theo phiên bản Messenger, quyền iOS và cách ký. Xem thông tin hỗ trợ trước khi cập nhật.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Tham gia nhóm BVN Repo",
+          "action": "https://t.me/bvnrepo",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "[Ủng hộ BVN Repo](https://bvnrepo.xyz/donate/)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Copyright © 2026 by BVN999",
+          "textColor": "#999999",
+          "fontSize": "10.0",
+          "alignment": 1
+        }
+      ],
+      "class": "DepictionStackView"
+    },
+    {
+      "tabname": "English",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "MessPP 1.1.34"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Translate messages in place, schedule a reply and lock selected chats with Face ID. Customize calls, sounds and the look of Messenger from the **Mess++** menu.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Watch the feature tour · 1 min 40 sec",
+          "action": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/MessPP-en.mp4",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{198,352}",
+          "itemCornerRadius": 14,
+          "screenshots": [
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/00.jpg",
+              "accessibilityText": "MessPP 1.1.34 for Messenger"
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/01.jpg",
+              "accessibilityText": "Chat translation. See translations below messages and get suggestions as you type a reply."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/02.jpg",
+              "accessibilityText": "Scheduled messages. Hold two fingers in a chat to schedule a message, check the time or cancel it."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/03.jpg",
+              "accessibilityText": "Read receipts. Tap the eye button to switch read receipts on or off in the chat."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/04.jpg",
+              "accessibilityText": "Recalled messages. Open the archive to see text and regular photos that Mess++ already saved locally."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/05.jpg",
+              "accessibilityText": "Chat locks. Find a person or group by name. Unlock with Face ID or your own four-digit PIN."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/06.jpg",
+              "accessibilityText": "Call controls. Confirm supported voice and video calls. Answer incoming calls as usual."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/07.jpg",
+              "accessibilityText": "Call recording. Tap REC or enable auto-recording. Test the REC alert before using it while locked."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/08.jpg",
+              "accessibilityText": "Custom sounds. Import sounds and preview separate alerts for calls and messages."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/09.jpg",
+              "accessibilityText": "Photos and videos. Prioritize HD uploads. Press and hold to save supported view-once media."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/10.jpg",
+              "accessibilityText": "Instants. Pick a photo or short video from your library in single-camera mode."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/11.jpg",
+              "accessibilityText": "Stories. Turn off previews or story seen receipts. Hold a photo or video to download it."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/12.jpg",
+              "accessibilityText": "Wallpapers and icons. Choose one wallpaper for the main pages and another for all your conversations."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/13.jpg",
+              "accessibilityText": "Inbox. Hide ads, the Meta AI button and friend suggestions to make room for your chats."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/14.jpg",
+              "accessibilityText": "Tab bar. Hide People or Notifications independently. Hold a tab to open Mess++ settings."
+            },
+            {
+              "url": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/en/15.jpg",
+              "accessibilityText": "Notifications and sharing. On the IPA build, check the shared group for notifications and file sharing."
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Illustrations use sample data. Swipe to explore each feature.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Browse the video by chapter",
+          "action": "https://bvnrepo999.github.io/infodeb/mess++/1.1.34/index.html#en",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Open Mess++"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Tap **Continue** on the welcome screen. If the shortcut is enabled, hold a tab at the bottom. Use the button at the top right to change languages.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Features"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Messages**\n\nRead without sending receipts, toggle receipts using the eye button and hide the typing indicator. Block ads and sponsored content in Messenger.\n\n**Chat translation**\n\nRead translations below the original messages. Include your sent messages or get suggestions as you type. Tap **Use**, edit or undo, then send the reply yourself. Choose from up to 16 target languages. Google Translate uses an unofficial connection. DeepL and Microsoft require API keys. Text goes to your chosen provider.\n\n**Scheduled messages**\n\nHold two fingers in a chat to create, view or delete up to 24 schedules. Pause sends and reminders together. For automatic sending, keep your phone unlocked and Messenger in front, with the right account and an empty composer. Keep protected chats open and unlocked. Review missed messages before sending again.\n\n**Recalled messages**\n\nBrowse text and regular photos that Mess++ already saved and matched on your device. Tap to zoom in on photos. Optional preview text is cached for up to 7 days. Enabling a chat lock pauses notification preview imports.\n\n**Chat locks**\n\nFind a person or group, filter locked chats and manage local locks. Double-tap with two fingers in a chat to toggle its lock. Create or change your four-digit PIN, use Face ID or lock all conversations with an adjustable grace period. Locks cover the chat screen. Names and previews may still appear in notifications.\n\n**Calls**\n\nConfirm supported outgoing voice and video calls. Messenger handles answering and calling back from the end screen. Stuck-call cleanup checks twice before asking iOS to end a matching unconnected call, with the device unlocked and Messenger in front. CallKit determines the outcome.\n\n**Recording**\n\nTap REC or enable automatic recording for connected calls. Test the REC alert before recording with the screen locked or in the background. Play M4A or WAV files in your library, up to 2 GB per file. Get consent from everyone and allow the required microphone and notification access. Audio capture and background time depend on iOS.\n\n**Use native calls**\n\nEnable this option and restart Messenger. It pauses REC, call confirmation, custom ringtones and stuck-call cleanup while keeping your preferences.\n\n**Sounds**\n\nImport, preview, rename and remove audio files. Set different ringtones and message sounds, or restore the defaults.\n\n**Photos and videos**\n\nPrefer HD when uploading photos. Hold supported view-once media to save a photo or download or share a video. Options include allowing screenshots and suppressing screenshot detection callbacks. Get the sender’s permission before saving or capturing media.\n\n**Instants**\n\nHide the inbox entry or choose a photo or a 0.5–10 second video from your library in single-camera mode. Keep Instants visible to use the library option.\n\n**Stories and Notes**\n\nHold a story to download a photo or video. Turn off previews or story seen receipts. Hide the Stories and Notes row below search.\n\n**Appearance**\n\nUse separate wallpapers for the main pages and for all chats. Preview and adjust each background’s transparency. Choose an available app icon. Hide Meta AI, friend suggestions or the iOS update prompt inside Messenger. Keep installing iOS security updates.\n\n**Tab bar**\n\nHide People or Notifications independently. Enable the shortcut and hold a tab to open Mess++. Change the menu language in the upper-right corner.\n\n**Notifications and sharing**\n\nOn the IPA build, check the App Group, preview permissions and push registration. Open iOS settings or retry registration. Duplicate alerts are grouped when the same message can be matched. Extensions depend on signing configuration. Export diagnostics if you need support.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Details"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "BVN"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Category",
+          "text": "Tweak"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Messenger",
+          "text": "592.0.0 · 1143798225"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "Tweak 15+ · IPA 15.1+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Installation",
+          "text": "Rootless · TrollFools · IPA"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Availability varies by Messenger version, iOS permissions and signing. Check compatibility before updating.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Join the BVN Repo community",
+          "action": "https://t.me/bvnrepo",
+          "openExternal": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "[Support BVN Repo](https://bvnrepo.xyz/donate/)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Copyright © 2026 by BVN999",
+          "textColor": "#999999",
+          "fontSize": "10.0",
+          "alignment": 1
+        }
+      ],
+      "class": "DepictionStackView"
+    },
+    {
+      "tabname": "Lịch sử",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Lịch sử / Changes"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Các mốc chọn lọc. Tính năng cũ có thể đã thay đổi.\n\nSelected releases. Earlier features may have changed.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 1.1.34\n\nĐiều chỉnh xác nhận gọi đi, giữ cách nghe máy của Messenger và kiểm tra hai lần trước khi yêu cầu dọn một cuộc gọi treo đủ điều kiện.\n\n*Revised outgoing confirmation, kept native answering and added two checks before requesting eligible stuck-call cleanup.*\n\n### 1.1.33\n\nChỉnh góc bong bóng khi bật nền chat.\n\n*Improved bubble corners on custom chat wallpapers.*\n\n### 1.1.32\n\nĐiều chỉnh nền chat, đối chiếu thông báo trùng và thêm lối tắt tới cài đặt thông báo iOS.\n\n*Refined chat backgrounds, duplicate matching and access to iOS notification settings.*\n\n### 1.1.31\n\nTìm và lọc các chat đã khóa, tạm dừng lịch tự gửi và lời nhắc.\n\n*Search and filter locked chats, pause scheduled sending and reminders.*\n\n### 1.1.30\n\nCập nhật REC khi đổi tab, giới hạn 2 GB mỗi bản ghi và điều chỉnh ảnh nền.\n\n*Updated REC across tabs, introduced a 2 GB recording limit per file and refined wallpapers.*\n\n### 1.1.5\n\nThêm ghi âm và tùy chọn ẩn Ảnh tức thì. Sửa lỗi.\n\n*Added call recording and an option to hide Instants. Bug fixes.*\n\n### 1.0.7\n\nThêm khóa đoạn chat.\n\n*Added chat locks.*\n\n### 1.0.6\n\nThử nghiệm lưu thông báo và xem lại tin đã thu hồi.\n\n*Tested notification storage and recalled messages.*\n\n### 1.0.5\n\nSửa lỗi.\n\n*Bug fixes.*\n\n### 1.0.4\n\nSửa ẩn vòng tròn AI và bổ sung cách mở cài đặt từ Menu.\n\n*Fixed AI circle hiding and added another way to open settings from Menu.*\n\n### 1.0.3\n\nĐổi cài đặt, thêm tải ảnh và video xem một lần, thử các tùy chọn ẩn Thông báo, Menu và Chat.\n\n*Revised settings, added view-once downloads and introduced options to hide Notifications, Menu and Chats.*\n\n### 1.0.2\n\nSửa lỗi.\n\n*Bug fixes.*\n\n### 1.0.1\n\nSửa nút con mắt và thêm ẩn mục Tin.\n\n*Fixed the eye button and added a Stories visibility option.*\n\n### 1.0.0\n\nSửa lỗi thoát ứng dụng, thêm ẩn AI và hàng Tin, sửa cách hiện cài đặt.\n\n*Fixed crashes and settings visibility, added controls for the AI button and Stories row.*\n\n### 0.0.1\n\nPhát hành lần đầu.\n\n*First release.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Copyright © 2026 by BVN999",
+          "textColor": "#999999",
+          "fontSize": "10.0",
+          "alignment": 1
+        }
+      ],
+      "class": "DepictionStackView"
+    },
+    {
+      "tabname": "Hỗ trợ",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Hỗ trợ / Support"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram · BVN Repo",
+          "action": "https://t.me/bvnrepo"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram · Admin",
+          "action": "https://t.me/bvnsupport"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram · Nhóm / Group",
+          "action": "https://t.me/repobvn"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Facebook · BVN Repo",
+          "action": "https://facebook.com/repocydiaBVN"
+        },
+        {
+          "class": "DepictionSpacerView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Ủng hộ / Donate"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "BVN Repo",
+          "action": "https://bvnrepo.xyz/donate/"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "PayPal",
+          "action": "https://www.paypal.com/paypalme/repocydiaBVN/"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mời cà phê / Buy me a coffee",
+          "action": "https://support-jailbreak.github.io/infodeb/DONATE/"
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Copyright © 2026 by BVN999",
+          "textColor": "#999999",
+          "fontSize": "10.0",
+          "alignment": 1
+        }
+      ],
+      "class": "DepictionStackView"
+    }
+  ],
+  "class": "DepictionTabView"
 }
