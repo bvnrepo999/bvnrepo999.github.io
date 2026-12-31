@@ -1,7 +1,7 @@
 {
  "id": "com.bvn.jinsb.batterydetails",
  "name": "BVN • Chi tiết pin",
- "version": "1.0.1",
+ "version": "1.0.0",
  "author": "BVN",
  "description": "Chạm 3 lần ở góc phải thanh trạng thái để xem pin. Các thông số nâng cao phụ thuộc vào dữ liệu iOS cung cấp.",
  "section": "Pin",
